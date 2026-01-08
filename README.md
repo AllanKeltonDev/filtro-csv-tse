@@ -15,14 +15,14 @@ Esta ferramenta foi desenvolvida para facilitar o trabalho com os grandes arquiv
 
 ### Funcionalidades
 
-| Recurso | Descrição |
-|---------|-----------|
+| Recurso                            | Descrição                                                       |
+| ---------------------------------- | --------------------------------------------------------------- |
 | 🔄 Detecção automática de encoding | Suporta UTF-8 e Latin-1 (ISO-8859-1), comum nos arquivos do TSE |
-| 📊 Processamento em chunks | Processa arquivos grandes sem estourar a memória |
-| 🎯 Filtros flexíveis | Igual, diferente, contém, começa com, termina com, maior, menor |
-| 💡 Sugestão de valores | Sugere valores quando a coluna tem poucas opções únicas |
-| 👁️ Preview dos dados | Visualize os dados antes de processar |
-| 📈 Estatísticas | Veja quantas linhas foram filtradas |
+| 📊 Processamento em chunks         | Processa arquivos grandes sem estourar a memória                |
+| 🎯 Filtros flexíveis               | Igual, diferente, contém, começa com, termina com, maior, menor |
+| 💡 Sugestão de valores             | Sugere valores quando a coluna tem poucas opções únicas         |
+| 👁️ Preview dos dados               | Visualize os dados antes de processar                           |
+| 📈 Estatísticas                    | Veja quantas linhas foram filtradas                             |
 
 ---
 
@@ -81,25 +81,25 @@ Abra [http://localhost:5173](http://localhost:5173)
 
 Clique em "+ Adicionar filtro" para criar condições. Cada filtro tem três partes:
 
-| Campo | Descrição |
-|-------|-----------|
-| Coluna | A coluna que será verificada |
+| Campo    | Descrição                          |
+| -------- | ---------------------------------- |
+| Coluna   | A coluna que será verificada       |
 | Operador | Como comparar (veja tabela abaixo) |
-| Valor | O valor para comparação |
+| Valor    | O valor para comparação            |
 
 **Operadores disponíveis:**
 
-| Operador | Descrição | Exemplo |
-|----------|-----------|---------|
-| `=` | Igual a | SG_UF = "SP" |
-| `≠` | Diferente de | DS_CARGO ≠ "VEREADOR" |
-| `contém` | Texto contém | NM_CANDIDATO contém "SILVA" |
-| `começa com` | Texto inicia com | NM_URNA_CANDIDATO começa com "DR" |
-| `termina com` | Texto termina com | NM_CANDIDATO termina com "JUNIOR" |
-| `>` | Maior que (numérico) | QT_VOTOS > 1000 |
-| `<` | Menor que (numérico) | NR_IDADE_DATA_POSSE < 30 |
-| `>=` | Maior ou igual | QT_VOTOS >= 500 |
-| `<=` | Menor ou igual | NR_IDADE_DATA_POSSE <= 25 |
+| Operador      | Descrição            | Exemplo                           |
+| ------------- | -------------------- | --------------------------------- |
+| `=`           | Igual a              | SG_UF = "SP"                      |
+| `≠`           | Diferente de         | DS_CARGO ≠ "VEREADOR"             |
+| `contém`      | Texto contém         | NM_CANDIDATO contém "SILVA"       |
+| `começa com`  | Texto inicia com     | NM_URNA_CANDIDATO começa com "DR" |
+| `termina com` | Texto termina com    | NM_CANDIDATO termina com "JUNIOR" |
+| `>`           | Maior que (numérico) | QT_VOTOS > 1000                   |
+| `<`           | Menor que (numérico) | NR_IDADE_DATA_POSSE < 30          |
+| `>=`          | Maior ou igual       | QT_VOTOS >= 500                   |
+| `<=`          | Menor ou igual       | NR_IDADE_DATA_POSSE <= 25         |
 
 > **Nota:** Todos os filtros são aplicados com lógica AND (todas as condições devem ser satisfeitas).
 
@@ -186,11 +186,11 @@ filtro-csv-tse/
 
 ## 🛠️ Tecnologias Utilizadas
 
-| Tecnologia | Versão | Uso |
-|------------|--------|-----|
-| [React](https://react.dev/) | 18.x | Interface de usuário |
-| [Vite](https://vitejs.dev/) | 5.x | Build e dev server |
-| [PapaParse](https://www.papaparse.com/) | 5.x | Parsing de CSV |
+| Tecnologia                              | Versão | Uso                  |
+| --------------------------------------- | ------ | -------------------- |
+| [React](https://react.dev/)             | 18.x   | Interface de usuário |
+| [Vite](https://vitejs.dev/)             | 5.x    | Build e dev server   |
+| [PapaParse](https://www.papaparse.com/) | 5.x    | Parsing de CSV       |
 
 ---
 
@@ -203,14 +203,14 @@ Os arquivos CSV do TSE estão disponíveis em:
 
 ### Arquivos Comuns
 
-| Arquivo | Descrição | Tamanho Típico |
-|---------|-----------|----------------|
-| `votacao_candidato_munzona` | Votação por candidato, município e zona | ~500MB |
-| `votacao_secao` | Votação por seção eleitoral | ~1GB |
-| `consulta_cand` | Dados dos candidatos | ~100MB |
-| `bem_candidato` | Bens declarados pelos candidatos | ~200MB |
-| `receitas_candidatos` | Receitas de campanha | ~150MB |
-| `despesas_candidatos` | Despesas de campanha | ~200MB |
+| Arquivo                     | Descrição                               | Tamanho Típico |
+| --------------------------- | --------------------------------------- | -------------- |
+| `votacao_candidato_munzona` | Votação por candidato, município e zona | ~500MB         |
+| `votacao_secao`             | Votação por seção eleitoral             | ~1GB           |
+| `consulta_cand`             | Dados dos candidatos                    | ~100MB         |
+| `bem_candidato`             | Bens declarados pelos candidatos        | ~200MB         |
+| `receitas_candidatos`       | Receitas de campanha                    | ~150MB         |
+| `despesas_candidatos`       | Despesas de campanha                    | ~200MB         |
 
 ---
 
