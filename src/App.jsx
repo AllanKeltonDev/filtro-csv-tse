@@ -399,7 +399,7 @@ function App() {
             {preview.length > 0 && (
               <section className="section">
                 <div className="section-title">
-                  👁️ Preview (primeiras 5 linhas)
+                  👁️ Prévia (primeiras 5 linhas)
                 </div>
                 <div className="table-container">
                   <table className="preview-table">
